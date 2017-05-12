@@ -30,8 +30,14 @@
         •	Done (Terminado o finalizado)
          _NOTA_: Cada vez que se termina un paso se mueve al siguiente paso de izquierda a derecha hasta que las 
                  assignment llegan a Done.
-    3. [Wiki](https://github.com/norgedc84/Java-Programming-2/wiki)- En el lado derecho tendremos un menú generado por nosotros donde tendremos copia de las asignaciones 
-        enviadas.
+    3. [Wiki](https://github.com/norgedc84/Java-Programming-2/wiki)- En el lado derecho tendremos un menú generado por 
+        nosotros donde tendremos copia de las asignaciones enviadas.
+          Pages
+           •	[Home](https://github.com/norgedc84/Java-Programming-2/wiki)
+           •	[Assignment 0 Java](https://github.com/norgedc84/Java-Programming-2/wiki/Assignment-0-Java)
+           •	[Instruction for Repository Java Programming 2](https://github.com/norgedc84/Java-Programming-2/wiki/Instruction-for-Repository-Java-Programming-2)
+           •	[Java Programming 2 Wiki](https://github.com/norgedc84/Java-Programming-2/wiki/Java-Programming-2-Wiki)
+
 
 
 En resumen de esta forma podremos avanzar mas rapido en los temas y tener toda la documentacion necesaria ademas de un acceso rapido y controlado de toda la informacion para el curso ademas de no depender de herramientas externas.
